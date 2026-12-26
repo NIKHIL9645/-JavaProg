@@ -1,5 +1,4 @@
-package Interview_Codes.Arryas;
-
+package arrays;
 public class Find_Max_element {
     static void main() {
 
