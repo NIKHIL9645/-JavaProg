@@ -92,9 +92,6 @@ public class Merge2_Sorted_Arrays {
     }
 
 
-
-
-
     //    Time: O(N log K)   O(N) including result, or O(K) auxiliary heap space
     static List<Integer> mergeKSortedArrays_OptimizedApproach() {
 
@@ -129,7 +126,6 @@ public class Merge2_Sorted_Arrays {
 
 
         }
-
 //        System.out.println(result);
 
         return result;
